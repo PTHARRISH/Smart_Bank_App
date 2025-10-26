@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variable files
+.env
+.env.*
+*.env
+
+# Databases
+db.sqlite3
+*.sqlite3
+*.sqlite
+*.db
+*.db.sqlite3
+*.sqlite3-journal
+
+# Migrations (ignore migration files if you don't want them tracked)
+**/migrations/
+**/migrations/*.py
+**/migrations/*.pyc
+**/migrations/__pycache__/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+*.swp
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Django static and media files
+staticfiles/
+media/
+*.pyc
+*.pyo
+
+# Django secret files
+local_settings.py
